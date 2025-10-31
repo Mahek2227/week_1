@@ -1,0 +1,10 @@
+# week_1
+The world is facing increasing environmental degradation due to unsustainable consumption of electronic products and improper disposal of electronic waste (e-waste). With rapid technological advancement, urbanization, and population growth, the amount of discarded electronic devices such as mobile phones, computers, and home appliances is rising at an alarming rate. This has resulted in excessive waste generation, toxic pollution, and loss of recyclable materials, threatening both human health and ecological balance.
+There is an urgent need for sustainable and intelligent solutions that promote responsible e-waste management, encourage material recovery, and support eco-friendly recycling practices to ensure environmental, social, and economic well-being for future generations.
+To addressthis issue, there is a need for an intelligent, automated system that can accurately classify different types of e-waste materials such as plastic, metal, glass, and circuit boards using advanced technologies like Convolutional Neural Networks (CNNs). Such a system can promote sustainable e-waste recycling, improve sorting accuracy, and reduce the environmental impact caused by improper disposal of electronic devices.
+Dataset Name: E-Waste Image Dataset — A Comprehensive Dataset for Smart E-Waste Classification and Recycling
+About Dataset:
+This dataset contains images of various e-waste materials categorized into multiple classes such as plastic, metal, glass, circuit boards, and wires. It is designed for machine learning and computer vision projects focused on promoting sustainable e-waste management and AI-powered recycling systems. The dataset is ideal for building CNN-based classification or object detection models for identifying e-waste components.
+Source: Kaggle / Custom Collected Dataset
+
+Steps 1. Collect & Prepare Dataset 2. Train The CNN model Online at Teachable Machine 3. Evaluate & Test the Model 4. Build the Web Interface 5. Test the Complete Application 6. Deploy & Document
